@@ -37,14 +37,14 @@ Aplikasi menggunakan `useMaterial3: true` dan `ColorScheme.fromSeed()` untuk men
 
 ```mermaid
 flowchart TD
-    A([🟢 User menekan FAB]) --> B[📅 Ambil waktu: DateTime.now]
-    B --> C[🔤 Format ke HH:MM:SS<br/>padLeft 2, '0']
-    C --> D[⚙️ Buat AndroidNotificationDetails<br/>channelId, importance, priority]
-    D --> E[📤 notifikasiPlugin.show<br/>id, title, body, details]
-    E --> F[🔔 Notifikasi muncul<br/>di status bar]
-    E --> G[📋 Simpan ke riwayat<br/>setState update UI]
-    G --> H[🎬 Banner slide-down<br/>dari atas layar]
-    H --> I[⏱️ Auto-hide<br/>setelah 4 detik]
+    A([🟢 User menekan FAB]) --> B[ Ambil waktu: DateTime.now]
+    B --> C[ Format ke HH:MM:SS<br/>padLeft 2, '0']
+    C --> D[ Buat AndroidNotificationDetails<br/>channelId, importance, priority]
+    D --> E[ notifikasiPlugin.show<br/>id, title, body, details]
+    E --> F[ Notifikasi muncul<br/>di status bar]
+    E --> G[ Simpan ke riwayat<br/>setState update UI]
+    G --> H[ Banner slide-down<br/>dari atas layar]
+    H --> I[ Auto-hide<br/>setelah 4 detik]
 
     style A fill:#4CAF50,color:#fff,stroke:#388E3C
     style F fill:#3F51B5,color:#fff,stroke:#303F9F
@@ -89,4 +89,5 @@ flutter run
 
 ## Hasil Tampilan
 
-![Screenshot](screenshot.png)
+<img width="317" height="619" alt="Screenshot 2026-04-15 180133" src="https://github.com/user-attachments/assets/16475d22-4093-4d1b-b003-1cb0905b4639" />
+
